@@ -51,7 +51,9 @@ const achievers = [
     id: "2023PECCS486",
     name: "Shabeshvaran S",
     img: "https://ik.imagekit.io/codersforum/Wall%20of%20fame/wall%20of%20fame/shabeshvaran.jpeg",
-    achievements: ["Winner of January Monthly Contest, 2025 - Techscribe"],
+    achievements: ["Winner of January Monthly Contest, 2025 - Techscribe",
+      "Contribution to Coders Forum Website"
+    ],
   },
   {
     id: "2023PECCS588",
@@ -76,7 +78,8 @@ const achievers = [
     name: "Rahul N",
     img: "https://ik.imagekit.io/codersforum/Wall%20of%20fame/wall%20of%20fame/rahul.jpg",
     achievements: ["Extensive Contribution to ClashOfCoders Contest Website",
-      "Winner of July Monthly Contest, 2024 - Automate.PY"],
+      "Winner of July Monthly Contest, 2024 - Automate.PY",
+    "Contribution to Coders Forum Website"],
   },
   {
     id: "2023PECCS432",
@@ -158,6 +161,18 @@ const achievers = [
     img: "https://ik.imagekit.io/codersforum/Wall%20of%20fame/wall%20of%20fame/elevarasar.jpeg",
     achievements: ["Winner of July Monthly Contest, 2023 - MATRICKS"],
   },
+  {
+    id: "2023PECCS444",
+    name: "Vidhushi",
+    img: "https://ik.imagekit.io/codersforum/Wall%20of%20fame/wall%20of%20fame/Vidhushi.jpeg",
+    achievements: ["Contribution to Coders Forum Website"],
+},
+{
+    id: "2023PECCS431",
+    name: "Uma Maheshwari",
+    img: "https://ik.imagekit.io/codersforum/Wall%20of%20fame/wall%20of%20fame/Uma%20Maheshwari.jpeg",
+    achievements: ["Contribution to Coders Forum Website"],
+},
 ];
 
 function renderCard(person) {
